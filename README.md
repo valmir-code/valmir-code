@@ -40,7 +40,7 @@ Trago uma base sólida de negócio construída em **Compras e Gestão Operaciona
 - 🔗 [**analise-copa-do-mundo-fifa-1998-2014**](https://github.com/valmir-code/analise-copa-do-mundo-fifa-1998-2014) — Pipeline ELT e análise exploratória utilizando **Python, pandas, SQLAlchemy e PostgreSQL**.
 - 🔗 [**airbnb-rio-analytics**](https://github.com/valmir-code/airbnb-rio-analytics) — Modelagem de Data Warehouse em **Star Schema** com **PostgreSQL** para análise de acomodações no Rio de Janeiro.
 - 🔗 [**powerbi-dashboard-superstore**](https://github.com/valmir-code/powerbi-dashboard-superstore) — Dashboard interativo de KPIs e indicadores gerenciais desenvolvido em **Power BI (DAX)**.
-- 🔗 [**digital-store-backen**](https://github.com/valmir-code/digital-store-backen) — API REST em camadas com **Node.js, Express, PostgreSQL, Sequelize, JWT e Swagger** (projeto Full Stack Geração Tech).
+- 🔗 [**digital-store-backend**](https://github.com/valmir-code/digital-store-backend) — API REST em camadas com **Node.js, Express, PostgreSQL, Sequelize, JWT e Swagger** (projeto Full Stack Geração Tech).
 
 ---
 
